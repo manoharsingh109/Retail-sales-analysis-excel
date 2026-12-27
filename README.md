@@ -6,7 +6,7 @@ Which year had the highest sales, and which was most profitable? In this dataset
 
 [Download the Excel workbook](Retail_Sales_Analysis_Dashboard.xlsx?raw=true) and open it in desktop Excel. Start on Project_Overview and use the navigation buttons. Filter by year, region, category or channel, or select a date range on the timeline. Clear all filters to reproduce the figures below.
 
-![Sales summary](sales.svg)
+<img width="1432" height="775" alt="Sales_Dashboard" src="https://github.com/user-attachments/assets/bc5c492b-dc02-41a4-907d-bdc2ddb2a5fc" />
 
 | Year | Net sales (INR) | Gross profit (INR) | Gross margin |
 |---|---:|---:|---:|
@@ -16,7 +16,8 @@ Which year had the highest sales, and which was most profitable? In this dataset
 
 Electronics accounted for 74.74% of net sales. Laptops alone generated INR 93.30 million. Comparing margins by product and discount band would help explain the annual change before making pricing decisions.
 
-![Customer order summary](orders.svg)
+<img width="1446" height="775" alt="Customer_Dashboard" src="https://github.com/user-attachments/assets/71750f54-9220-4117-95c1-fc6bd40b98be" />
+
 
 ## How the numbers were calculated
 
